@@ -1,0 +1,385 @@
+/* Statistics Section - EXACT COPY from original theme */
+
+/* Main Stats Section */
+.stats-section-wrapper {
+  width: 100%;
+  background-color: #000000;
+  padding: 80px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Container Styles */
+.elementor-element-ec766c0 {
+  background-color: #000000;
+  padding: 80px 0;
+  display: block !important;
+}
+
+.elementor-element-ec766c0 .e-con-inner {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 60px !important;
+}
+
+.e-grid {
+  width: 100%;
+}
+
+.e-con-boxed {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.e-con-inner {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 80px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  padding: 40px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.e-con-full {
+  width: 100%;
+}
+
+.e-flex1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-height: 250px;
+  flex: 1;
+  max-width: 300px;
+  min-width: 250px;
+  flex-shrink: 0;
+}
+
+/* Counter Border SVG */
+.svg-counter-border {
+  width: 100%;
+  height: 100%;
+  color: #ffffff;
+  stroke: currentColor;
+  fill: none;
+  transition: transform 0.3s ease;
+}
+
+/* Absolute positioning for counter content */
+.elementor-absolute {
+  position: absolute !important;
+}
+
+.e-transform {
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+}
+
+/* Counter Wrapper */
+.pxl-counter-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  position: relative;
+}
+
+.pxl-counter-wrapper1 {
+  color: #ffffff;
+}
+
+/* Counter Number SVG - CRITICAL STYLES */
+.pxl-counter-number {
+  margin-bottom: 20px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dynamic-svg {
+  width: auto;
+  height: 120px;
+  overflow: visible;
+  display: block;
+  margin: 0 auto;
+}
+
+.dynamic-svg {
+  display: block;
+  margin: 0 auto;
+  height: 120px;
+  width: auto;
+  overflow: visible;
+}
+
+.dynamic-svg text {
+  font-family: var(--secondary-font), sans-serif;
+  font-size: 100px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  fill: transparent;
+  color: transparent;
+  -webkit-text-stroke-width: 2px;
+  stroke-width: 2px;
+  -webkit-text-stroke-color: #fff;
+  stroke: #fff;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.pxl-number-value,
+.pxl-number-suffix {
+  font-family: var(--secondary-font), sans-serif;
+  font-size: 100px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  fill: transparent;
+  color: transparent;
+  -webkit-text-stroke-width: 2px;
+  stroke-width: 2px;
+  -webkit-text-stroke-color: #fff;
+  stroke: #fff;
+}
+
+/* Counter Title */
+.pxl-counter-title {
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0;
+  text-align: center;
+}
+
+.pxl-title-text {
+  color: inherit;
+}
+
+/* Visibility Control - EXACT COPY */
+.visibility-hidden {
+  visibility: hidden;
+  opacity: 0;
+}
+
+/* Stroke Animation Effect - EXACT COPY from original */
+.animated-text-stroke {
+  -webkit-animation: animated-text-stroke 2s ease forwards;
+  -khtml-animation: animated-text-stroke 2s ease forwards;
+  -moz-animation: animated-text-stroke 2s ease forwards;
+  -ms-animation: animated-text-stroke 2s ease forwards;
+  -o-animation: animated-text-stroke 2s ease forwards;
+  animation: animated-text-stroke 2s ease forwards;
+}
+
+@-webkit-keyframes animated-text-stroke {
+  0% {
+    stroke-dasharray: 0 100%;
+    stroke-dashoffset: 100%;
+    fill: transparent;
+    color: transparent;
+  }
+  100% {
+    stroke-dasharray: 100% 0%;
+    stroke-dashoffset: 0%;
+    fill: #ffffff;
+    color: #ffffff;
+  }
+}
+
+@keyframes animated-text-stroke {
+  0% {
+    stroke-dasharray: 0 100%;
+    stroke-dashoffset: 100%;
+    fill: transparent;
+    color: transparent;
+  }
+  100% {
+    stroke-dasharray: 100% 0%;
+    stroke-dashoffset: 0%;
+    fill: #ffffff;
+    color: #ffffff;
+  }
+}
+
+/* Hover Effects - EXACT COPY from original */
+.e-con.e-child {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.e-con.e-child:hover .svg-counter-border {
+  transform: scale(1.05);
+}
+
+.e-con.e-child:hover .pxl-counter-number {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+
+/* Icon Wrapper Styles */
+.pxl-icon-wrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.pxl-icon-item {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Widget Container */
+.elementor-widget-container {
+  width: 100%;
+  height: 100%;
+}
+
+/* Responsive Design - EXACT COPY */
+@media screen and (max-width: 1199px) {
+  .dynamic-svg text, .pxl-number-value, .pxl-number-suffix {
+    font-size: 86px;
+  }
+  
+  .pxl-counter-title {
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .e-con-inner {
+    flex-direction: column;
+    gap: 50px;
+    padding: 60px 20px;
+  }
+  
+  .e-flex1 {
+    max-width: 100%;
+    min-width: auto;
+    min-height: 200px;
+  }
+  
+  .dynamic-svg text, .pxl-number-value, .pxl-number-suffix {
+    font-size: 82px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .stats-section-wrapper {
+    padding: 60px 0;
+  }
+  
+  .e-con-boxed {
+    padding: 0 15px;
+  }
+  
+  .e-con-inner {
+    gap: 40px;
+    padding: 40px 15px;
+  }
+  
+  .e-flex1 {
+    min-height: 180px;
+  }
+  
+  .dynamic-svg text, .pxl-number-value, .pxl-number-suffix {
+    font-size: 76px;
+  }
+  
+  .pxl-counter-title {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 575px) {
+  .dynamic-svg text, .pxl-number-value, .pxl-number-suffix {
+    font-size: 70px;
+  }
+  
+  .pxl-counter-title {
+    font-size: 14px;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .animated-text-stroke {
+    animation: none !important;
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+    fill: #ffffff;
+    color: #ffffff;
+  }
+  
+  .e-con.e-child:hover .svg-counter-border,
+  .e-con.e-child:hover .pxl-counter-number {
+    transform: none;
+  }
+}
+
+/* Font Variables - EXACT COPY from original */
+:root {
+  --primary-font: 'Roboto', sans-serif;
+  --secondary-font: 'Montserrat', sans-serif;
+}
+
+/* Counter Responsive Font Sizes - EXACT COPY */
+.pxl-counter-wrapper1.counter-stroke1 .pxl-counter-number {
+  --pxl-font-size: 100px;
+  font-family: var(--secondary-font);
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+@media screen and (max-width: 1199px) {
+  .pxl-counter-wrapper1.counter-stroke1 .pxl-counter-number {
+    --pxl-font-size: 86px;
+  }
+  .dynamic-svg text, .pxl-number-value, .pxl-number-suffix {
+    font-size: 86px !important;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .pxl-counter-wrapper1.counter-stroke1 .pxl-counter-number {
+    --pxl-font-size: 82px;
+  }
+  .dynamic-svg text, .pxl-number-value, .pxl-number-suffix {
+    font-size: 82px !important;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .pxl-counter-wrapper1.counter-stroke1 .pxl-counter-number {
+    --pxl-font-size: 76px;
+  }
+  .dynamic-svg text, .pxl-number-value, .pxl-number-suffix {
+    font-size: 76px !important;
+  }
+}
+
+@media screen and (max-width: 575px) {
+  .pxl-counter-wrapper1.counter-stroke1 .pxl-counter-number {
+    --pxl-font-size: 70px;
+  }
+  .dynamic-svg text, .pxl-number-value, .pxl-number-suffix {
+    font-size: 70px !important;
+  }
+} 
